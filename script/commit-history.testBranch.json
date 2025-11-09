@@ -1,11 +1,11 @@
 [
   {
-    "sha": "HEAD",
+    "sha": "66a073029e442ede436a683147861612417e2066",
     "author": "BetoHerbas",
     "commit": {
       "date": "2025-11-09T22:43:12.000Z",
       "message": "Test commit",
-      "url": "https://github.com/luzhania/TDDLabBaseProject/commit/HEAD"
+      "url": "https://github.com/luzhania/TDDLabBaseProject/commit/66a073029e442ede436a683147861612417e2066"
     },
     "stats": {
       "total": 253,
@@ -14,6 +14,25 @@
       "date": "2025-11-09"
     },
     "coverage": 100,
+    "test_count": 1,
+    "failed_tests": 0,
+    "conclusion": "success"
+  },
+  {
+    "sha": "HEAD",
+    "author": "BetoHerbas",
+    "commit": {
+      "date": "2025-11-09T22:51:49.000Z",
+      "message": "test commit branch",
+      "url": "https://github.com/luzhania/TDDLabBaseProject/commit/HEAD"
+    },
+    "stats": {
+      "total": 4,
+      "additions": 4,
+      "deletions": 0,
+      "date": "2025-11-09"
+    },
+    "coverage": 50,
     "test_count": 1,
     "failed_tests": 0,
     "conclusion": "success"
