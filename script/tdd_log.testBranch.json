@@ -8,9 +8,15 @@
     "testId": 0
   },
   {
-    "commitId": "HEAD",
+    "commitId": "66a073029e442ede436a683147861612417e2066",
     "commitName": "Test commit",
     "commitTimestamp": 1762728193037,
     "testId": 0
+  },
+  {
+    "commitId": "HEAD",
+    "commitName": "test commit branch",
+    "commitTimestamp": 1762728709605,
+    "testId": 1
   }
 ]
