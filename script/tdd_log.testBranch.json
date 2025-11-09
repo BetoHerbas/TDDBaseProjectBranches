@@ -1,0 +1,16 @@
+[
+  {
+    "numPassedTests": 1,
+    "failedTests": 0,
+    "numTotalTests": 1,
+    "timestamp": 1762728170543,
+    "success": true,
+    "testId": 0
+  },
+  {
+    "commitId": "HEAD",
+    "commitName": "Test commit",
+    "commitTimestamp": 1762728193037,
+    "testId": 0
+  }
+]
